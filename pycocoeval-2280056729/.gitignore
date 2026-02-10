@@ -1,0 +1,73 @@
+# 923ac04f-cfc4-4f40-8cdb-221a5e90ec93 # Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# Models
+*.pth
+*.pt
+*.ckpt
+checkpoints/
+best_model/
+
+# Data (保留小样本用于测试)
+data/train/
+data/val/
+data/test/
+!data/samples/
+datasets/
+
+# Images
+*.jpg
+*.jpeg
+*.png
+!docs/images/
+
+# Annotations
+annotations/*.json
+!annotations/sample.json
+labels/
+
+# Results
+runs/
+results/
+outputs/
+experiments/
+logs/
+
+# Evaluation
+confusion_matrix*.png
+pr_curve*.png
+results*.txt
+
+# Augmentation cache
+*.cache
+*.pkl
+
+# Reports
+reports/*.pdf
+!reports/final_report.pdf
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb
+
+# Temporary
+tmp/
+temp/
+*.tmp
+
+build
+pycocoeval.egg-info
+
+pycocoeval/_mask.c
